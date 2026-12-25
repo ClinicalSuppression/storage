@@ -6,6 +6,17 @@
        - No screenshot / product-image sections. Images are skipped.
        - The logo is per-project and is NOT part of this template copy;
          each repo adds its own at images/logo.png.
+       - Icon style (one family across all my repos, set by the system-info
+         and quick-scaler icons): a dark navy tile (#1B1E2E) that fills the
+         whole square, rounded corners, a thin slate-blue border inset near
+         the edge. The project's initials go on top in a bold, heavy, rounded
+         sans-serif, pale lavender-white (#DDE3F0), with a subtle drop
+         shadow. One small flat pictogram sits below the initials in the
+         same pale color, with a single accent color per project. Nothing
+         else: no extra text, no gradients, no busy detail. The same artwork
+         serves as the README logo and, where the program has one, the app
+         icon in the code (Android appicon.png, Windows .ico, and any other
+         icon location the project uses).
        - License badges need care: the auto license shield reflects the repo's
          LICENSE file only. If a repo also carries material under separate
          terms (e.g. HCP Data Use Terms), add the second badge and use the
